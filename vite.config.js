@@ -4,5 +4,7 @@ import react from '@vitejs/plugin-react'
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react()],
-  base: process.env.NODE_ENV === 'production' ? '/my-react-app/' : '/',
+  // For GitHub Pages, update base to your repository name
+  // Example: base: '/your-repo-name/'
+  base: '/',
 })
